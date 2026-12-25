@@ -1,0 +1,519 @@
+{
+  "meta": {
+    "character": "Astaroth",
+    "animation": "andar",
+    "sheet": "astaroth-andar-sheet-transparente.png",
+    "sheetSizePx": {
+      "w": 3680,
+      "h": 650
+    },
+    "grid": {
+      "cols": 8,
+      "rows": 1
+    },
+    "cellPx": {
+      "w": 460,
+      "h": 650
+    },
+    "chromaKey": {
+      "background": "#00FF00",
+      "strategy": "green_dominance",
+      "softEdgeRange": [
+        45,
+        75
+      ],
+      "preserveCyanGlow": true
+    },
+    "note": "Recorte largo ajustado: o quadro do atlas original cortava ponta da espada/feixe e incluía fragmento do vizinho; célula alargada e vizinho limpo, sem cortar corpo nem feixe."
+  },
+  "frames": {
+    "WALK_01": {
+      "index": 0,
+      "col": 0,
+      "row": 0,
+      "normalized": {
+        "x": 0.0,
+        "y": 0,
+        "w": 0.125,
+        "h": 1
+      },
+      "framePx": {
+        "x": 0,
+        "y": 0,
+        "w": 460,
+        "h": 650
+      },
+      "sourceCropOriginalSheetPx": {
+        "x": -31,
+        "y": 470,
+        "w": 460,
+        "h": 650
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.98
+      },
+      "durationMs": 120
+    },
+    "WALK_02": {
+      "index": 1,
+      "col": 1,
+      "row": 0,
+      "normalized": {
+        "x": 0.125,
+        "y": 0,
+        "w": 0.125,
+        "h": 1
+      },
+      "framePx": {
+        "x": 460,
+        "y": 0,
+        "w": 460,
+        "h": 650
+      },
+      "sourceCropOriginalSheetPx": {
+        "x": 297,
+        "y": 470,
+        "w": 460,
+        "h": 650
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.98
+      },
+      "durationMs": 95
+    },
+    "WALK_03": {
+      "index": 2,
+      "col": 2,
+      "row": 0,
+      "normalized": {
+        "x": 0.25,
+        "y": 0,
+        "w": 0.125,
+        "h": 1
+      },
+      "framePx": {
+        "x": 920,
+        "y": 0,
+        "w": 460,
+        "h": 650
+      },
+      "sourceCropOriginalSheetPx": {
+        "x": 626,
+        "y": 470,
+        "w": 460,
+        "h": 650
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.98
+      },
+      "durationMs": 90
+    },
+    "WALK_04": {
+      "index": 3,
+      "col": 3,
+      "row": 0,
+      "normalized": {
+        "x": 0.375,
+        "y": 0,
+        "w": 0.125,
+        "h": 1
+      },
+      "framePx": {
+        "x": 1380,
+        "y": 0,
+        "w": 460,
+        "h": 650
+      },
+      "sourceCropOriginalSheetPx": {
+        "x": 955,
+        "y": 470,
+        "w": 460,
+        "h": 650
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.98
+      },
+      "durationMs": 115
+    },
+    "WALK_05": {
+      "index": 4,
+      "col": 4,
+      "row": 0,
+      "normalized": {
+        "x": 0.5,
+        "y": 0,
+        "w": 0.125,
+        "h": 1
+      },
+      "framePx": {
+        "x": 1840,
+        "y": 0,
+        "w": 460,
+        "h": 650
+      },
+      "sourceCropOriginalSheetPx": {
+        "x": 1284,
+        "y": 470,
+        "w": 460,
+        "h": 650
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.98
+      },
+      "durationMs": 120
+    },
+    "WALK_06": {
+      "index": 5,
+      "col": 5,
+      "row": 0,
+      "normalized": {
+        "x": 0.625,
+        "y": 0,
+        "w": 0.125,
+        "h": 1
+      },
+      "framePx": {
+        "x": 2300,
+        "y": 0,
+        "w": 460,
+        "h": 650
+      },
+      "sourceCropOriginalSheetPx": {
+        "x": 1613,
+        "y": 470,
+        "w": 460,
+        "h": 650
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.98
+      },
+      "durationMs": 95
+    },
+    "WALK_07": {
+      "index": 6,
+      "col": 6,
+      "row": 0,
+      "normalized": {
+        "x": 0.75,
+        "y": 0,
+        "w": 0.125,
+        "h": 1
+      },
+      "framePx": {
+        "x": 2760,
+        "y": 0,
+        "w": 460,
+        "h": 650
+      },
+      "sourceCropOriginalSheetPx": {
+        "x": 1942,
+        "y": 470,
+        "w": 460,
+        "h": 650
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.98
+      },
+      "durationMs": 90
+    },
+    "WALK_08": {
+      "index": 7,
+      "col": 7,
+      "row": 0,
+      "normalized": {
+        "x": 0.875,
+        "y": 0,
+        "w": 0.125,
+        "h": 1
+      },
+      "framePx": {
+        "x": 3220,
+        "y": 0,
+        "w": 460,
+        "h": 650
+      },
+      "sourceCropOriginalSheetPx": {
+        "x": 2271,
+        "y": 470,
+        "w": 460,
+        "h": 650
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.98
+      },
+      "durationMs": 115
+    }
+  },
+  "animations": {
+    "andar": {
+      "frames": [
+        "WALK_01",
+        "WALK_02",
+        "WALK_03",
+        "WALK_04",
+        "WALK_05",
+        "WALK_06",
+        "WALK_07",
+        "WALK_08"
+      ],
+      "frameDurationsMs": [
+        120,
+        95,
+        90,
+        115,
+        120,
+        95,
+        90,
+        115
+      ],
+      "totalDurationMs": 840,
+      "loop": true,
+      "strideLock": {
+        "enabled": true,
+        "pxPerFullCycleAtScale1": 168,
+        "contactFrames": [
+          "WALK_01",
+          "WALK_05"
+        ]
+      }
+    }
+  },
+  "originalAtlas": {
+    "animations": {
+      "combat_march_heavy": {
+        "frameDurationsMs": [
+          150,
+          110,
+          95,
+          130,
+          150,
+          110,
+          95,
+          130
+        ],
+        "frames": [
+          "WALK_01",
+          "WALK_02",
+          "WALK_03",
+          "WALK_04",
+          "WALK_05",
+          "WALK_06",
+          "WALK_07",
+          "WALK_08"
+        ],
+        "loop": true,
+        "totalDurationMs": 970
+      },
+      "walk": {
+        "averageFps": 9.52,
+        "frames": [
+          "WALK_01",
+          "WALK_02",
+          "WALK_03",
+          "WALK_04",
+          "WALK_05",
+          "WALK_06",
+          "WALK_07",
+          "WALK_08"
+        ],
+        "loop": true,
+        "strideLock": {
+          "contactFrames": [
+            "WALK_01",
+            "WALK_05"
+          ],
+          "enabled": true,
+          "pxPerFullCycleAtScale1": 168
+        },
+        "totalDurationMs": 840
+      }
+    },
+    "frames": {
+      "WALK_01": {
+        "duration": 120,
+        "index": 0,
+        "normalized": {
+          "h": 0.4056,
+          "w": 0.1224,
+          "x": 0.0125,
+          "y": 0.3241
+        },
+        "phase": "contact_a",
+        "pivot": {
+          "x": 0.58,
+          "y": 0.98
+        }
+      },
+      "WALK_02": {
+        "duration": 95,
+        "index": 1,
+        "normalized": {
+          "h": 0.4056,
+          "w": 0.1224,
+          "x": 0.1349,
+          "y": 0.3241
+        },
+        "phase": "down_a",
+        "pivot": {
+          "x": 0.58,
+          "y": 0.98
+        }
+      },
+      "WALK_03": {
+        "duration": 90,
+        "index": 2,
+        "normalized": {
+          "h": 0.4056,
+          "w": 0.1224,
+          "x": 0.2573,
+          "y": 0.3241
+        },
+        "phase": "passing_a",
+        "pivot": {
+          "x": 0.58,
+          "y": 0.98
+        }
+      },
+      "WALK_04": {
+        "duration": 115,
+        "index": 3,
+        "normalized": {
+          "h": 0.4056,
+          "w": 0.1224,
+          "x": 0.3797,
+          "y": 0.3241
+        },
+        "phase": "high_a",
+        "pivot": {
+          "x": 0.58,
+          "y": 0.98
+        }
+      },
+      "WALK_05": {
+        "duration": 120,
+        "index": 4,
+        "normalized": {
+          "h": 0.4056,
+          "w": 0.1224,
+          "x": 0.5021,
+          "y": 0.3241
+        },
+        "phase": "contact_b",
+        "pivot": {
+          "x": 0.58,
+          "y": 0.98
+        }
+      },
+      "WALK_06": {
+        "duration": 95,
+        "index": 5,
+        "normalized": {
+          "h": 0.4056,
+          "w": 0.1224,
+          "x": 0.6245,
+          "y": 0.3241
+        },
+        "phase": "down_b",
+        "pivot": {
+          "x": 0.58,
+          "y": 0.98
+        }
+      },
+      "WALK_07": {
+        "duration": 90,
+        "index": 6,
+        "normalized": {
+          "h": 0.4056,
+          "w": 0.1224,
+          "x": 0.7469,
+          "y": 0.3241
+        },
+        "phase": "passing_b",
+        "pivot": {
+          "x": 0.58,
+          "y": 0.98
+        }
+      },
+      "WALK_08": {
+        "duration": 115,
+        "index": 7,
+        "normalized": {
+          "h": 0.4056,
+          "w": 0.1224,
+          "x": 0.8693,
+          "y": 0.3241
+        },
+        "phase": "high_b",
+        "pivot": {
+          "x": 0.58,
+          "y": 0.98
+        }
+      }
+    },
+    "meta": {
+      "app": "Ars Goetia - 2D Sprite Animation Atlas",
+      "character": "Astaroth",
+      "chromaKey": {
+        "backgroundColor": "#00FF00",
+        "enabled": true,
+        "greenDominanceThreshold": 75,
+        "minGreenChannel": 100,
+        "note": "g - max(r,b) remove verde puro sem apagar brilho ciano da orbe/espada/víbora/selo.",
+        "preserveCyanGlow": true,
+        "softEdgeRange": [
+          45,
+          75
+        ],
+        "strategy": "green_dominance"
+      },
+      "coordinateNote": "Use normalized (0.0 a 1.0) multiplicado por img.naturalWidth/naturalHeight para recorte exato em qualquer resolução.",
+      "defaultPivot": {
+        "x": 0.58,
+        "y": 0.98
+      },
+      "facingDefault": "right",
+      "flipXForLeft": true,
+      "hitboxNormalized": {
+        "h": 0.8,
+        "w": 0.36,
+        "x": 0.38,
+        "y": 0.18
+      },
+      "image": "astaroth-walk-sheet.jpg",
+      "layout": {
+        "columns": 8,
+        "excludedRegions": {
+          "bottomLabelsTopY": 0.742,
+          "topTitleBottomY": 0.11
+        },
+        "rows": 1,
+        "totalFrames": 8,
+        "type": "horizontal_strip",
+        "uniformNormalizedBounds": {
+          "h": 0.4056,
+          "startX": 0.0125,
+          "stepX": 0.1224,
+          "w": 0.1224,
+          "y": 0.3241
+        }
+      },
+      "realImageSize": {
+        "h": 1512,
+        "w": 2688
+      },
+      "referenceSize": {
+        "h": 1080,
+        "w": 1920
+      },
+      "title": "Duke of the Abyss • 29th Spirit"
+    }
+  }
+}
